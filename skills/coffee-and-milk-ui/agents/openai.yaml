@@ -1,4 +1,6 @@
 interface:
   display_name: "Coffee & Milk UI"
   short_description: "Subtle Soft UI for dashboards and shadcn/ui"
+  icon_small: "./assets/coffee-milk.png"
+  icon_large: "./assets/coffee-milk.svg"
   default_prompt: "Use $coffee-and-milk-ui to refine this interface with subtle Soft UI depth, adapting to its brand and preserving existing functionality."
