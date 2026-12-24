@@ -155,16 +155,10 @@ h2 {
   color: var(--sui-muted);
 }
 .coffee-mark {
-  display: grid;
-  place-items: center;
+  display: block;
+  flex: none;
   width: 38px;
   height: 38px;
-  background: var(--sui-ink);
-  color: var(--sui-canvas);
-  border-radius: 12px;
-  font:
-    italic 700 28px/1 Georgia,
-    serif;
 }
 .review-controls {
   display: flex;
@@ -299,8 +293,6 @@ h2 {
 .sidebar-note .small {
   width: 30px;
   height: 30px;
-  border-radius: 10px;
-  font-size: 23px;
   margin-bottom: 14px;
 }
 .sidebar-note p {

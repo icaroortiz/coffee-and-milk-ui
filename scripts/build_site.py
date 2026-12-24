@@ -74,6 +74,7 @@ def main():
     html = (gallery / "index.html").read_text()
     replacements = {
         "../../skills/coffee-and-milk-ui/assets/soft-ui.css": "assets/soft-ui.css",
+        "../../skills/coffee-and-milk-ui/assets/coffee-milk.svg": "assets/coffee-milk.svg",
         "../../README.pt-BR.md": f"https://github.com/{args.repository}/blob/main/README.pt-BR.md",
         "../react-shadcn/README.md": "react/",
     }
@@ -85,7 +86,8 @@ def main():
     for name in ("gallery.css", "gallery.js"):
         shutil.copy2(gallery / name, output / name)
     (output / "assets").mkdir()
-    shutil.copy2(ROOT / "skills/coffee-and-milk-ui/assets/soft-ui.css", output / "assets/soft-ui.css")
+    for name in ("soft-ui.css", "coffee-milk.svg"):
+        shutil.copy2(ROOT / "skills/coffee-and-milk-ui/assets" / name, output / "assets" / name)
     shutil.copytree(built, output / "react")
     (output / ".nojekyll").touch()
     prefix = f"/{args.repository.split('/')[1]}/"
